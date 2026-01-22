@@ -1,0 +1,168 @@
+:root {
+  color-scheme: dark;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #0b0b0f;
+  color: #e6e6ef;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #0b0b0f;
+}
+
+button {
+  cursor: pointer;
+}
+
+input, textarea, select {
+  font: inherit;
+}
+
+.app-shell {
+  display: flex;
+  height: 100vh;
+}
+
+.left-pane {
+  flex: 1;
+  border-right: 1px solid #222;
+  display: flex;
+  flex-direction: column;
+}
+
+.left-toolbar {
+  padding: 12px;
+  border-bottom: 1px solid #222;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: #101019;
+}
+
+.preview-area {
+  position: relative;
+  flex: 1;
+  background: #0f111a;
+  overflow: auto;
+}
+
+.preview-placeholder {
+  padding: 40px;
+  color: #9fa3b0;
+}
+
+.right-pane {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.panel {
+  flex: 1;
+  border-bottom: 1px solid #222;
+  padding: 16px;
+  overflow: auto;
+}
+
+.panel:last-child {
+  border-bottom: none;
+}
+
+.card {
+  background: #151720;
+  border: 1px solid #242636;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.key-gate {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.key-card {
+  width: 420px;
+  background: #151720;
+  border: 1px solid #242636;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.key-icon {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #1f2230;
+  border: 1px solid #2a2d40;
+  border-radius: 999px;
+  padding: 6px 10px;
+}
+
+.dimmed {
+  opacity: 0.2;
+  pointer-events: none;
+}
+
+.patch-box {
+  position: absolute;
+  border: 2px solid;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.patch-box.selected {
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.3);
+}
+
+.badge {
+  display: inline-flex;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #1f2230;
+  font-size: 12px;
+}
+
+.status-light {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+.status-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.diff-block {
+  font-family: 'Fira Code', monospace;
+  font-size: 12px;
+  white-space: pre-wrap;
+  background: #0e0f17;
+  border: 1px solid #1e2030;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.grid {
+  display: grid;
+  gap: 12px;
+}

@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+.DS_Store
+*.log
+*.sqlite3
+*.db
+*.index
+__pycache__/
+.pytest_cache/
+.venv/
+.venv
+.env

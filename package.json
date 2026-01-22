@@ -1,0 +1,12 @@
+{
+  "name": "resume-patcher-rag",
+  "private": true,
+  "workspaces": [
+    "apps/desktop",
+    "packages/shared"
+  ],
+  "scripts": {
+    "dev": "npm --workspace apps/desktop run dev",
+    "test": "npm --workspace packages/shared run test && npm --workspace apps/desktop run test"
+  }
+}
